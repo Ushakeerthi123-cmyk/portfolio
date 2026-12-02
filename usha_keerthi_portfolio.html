@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Usha Keerthi, AI and Data Science engineering student.">
+  <title>Usha Keerthi | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a30;
+      --text: #eef2ff;
+      --muted: #aab5d1;
+      --accent: #8b9cff;
+      --accent2: #63e6c5;
+      --line: rgba(255,255,255,.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at 85% 5%, #1c2850 0, transparent 28%), var(--bg);
+      color: var(--text); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .4px; font-size: 1.15rem; }
+    .brand span { color: var(--accent2); }
+    .navlinks { display: flex; gap: 24px; flex-wrap: wrap; }
+    .navlinks a { color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--accent2); }
+    .hero { min-height: 78vh; display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: 45px; padding: 75px 0; }
+    .eyebrow { color: var(--accent2); text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: 700; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.4rem); line-height: 1.04; margin: 15px 0 18px; }
+    h1 span { color: var(--accent); }
+    .intro { color: var(--muted); max-width: 650px; font-size: 1.08rem; }
+    .actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-block; padding: 12px 19px; border-radius: 10px; font-weight: 700; border: 1px solid var(--line); }
+    .primary { background: linear-gradient(110deg, var(--accent), #a7b1ff); color: #10162a; border: 0; }
+    .secondary:hover { border-color: var(--accent2); }
+    .profile-card { background: linear-gradient(145deg, rgba(139,156,255,.18), rgba(99,230,197,.08)); border: 1px solid var(--line); border-radius: 24px; padding: 28px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.2); }
+    .avatar { width: 145px; height: 145px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center; font-size: 3.4rem; font-weight: 800; color: #10162a; background: linear-gradient(135deg, var(--accent2), var(--accent)); }
+    .profile-card p { color: var(--muted); font-size: .92rem; }
+    section { padding: 65px 0; }
+    .section-title { font-size: 2rem; margin-bottom: 10px; }
+    .section-sub { color: var(--muted); margin-bottom: 28px; }
+    .about-grid, .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: rgba(18,26,48,.88); border: 1px solid var(--line); border-radius: 17px; padding: 23px; }
+    .card h3 { margin-bottom: 9px; }
+    .card p { color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 11px; }
+    .skill { padding: 10px 15px; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; color: #dce3ff; }
+    .project-card { min-height: 180px; display: flex; flex-direction: column; }
+    .project-card p { flex: 1; }
+    .tag { color: var(--accent2); font-size: .8rem; margin-top: 15px; }
+    .contact { text-align: center; background: linear-gradient(135deg, rgba(139,156,255,.12), rgba(99,230,197,.07)); border: 1px solid var(--line); border-radius: 22px; padding: 38px 20px; }
+    .contact p { color: var(--muted); margin: 10px auto 22px; max-width: 580px; }
+    footer { color: var(--muted); text-align: center; padding: 28px 0; border-top: 1px solid var(--line); font-size: .88rem; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; padding: 65px 0; }
+      .profile-card { max-width: 360px; }
+      .about-grid, .project-grid { grid-template-columns: 1fr; }
+      nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+      .navlinks { gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">USHA<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" id="home">
+        <div>
+          <p class="eyebrow">AI & Data Science Engineering Student</p>
+          <h1>Hi, I'm <span>Usha Keerthi.</span></h1>
+          <p class="intro">I’m an engineering student at Sambhram Institute of Technology, interested in programming, technology and building useful projects. I enjoy learning new concepts and turning ideas into practical solutions.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore My Work</a>
+            <a class="btn secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="avatar">UK</div>
+          <h2>Usha Keerthi</h2>
+          <p>AI & Data Science</p>
+          <p>Sambhram Institute of Technology</p>
+        </aside>
+      </section>
+
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">A little introduction.</p>
+        <div class="about-grid">
+          <article class="card">
+            <h3>Education</h3>
+            <p><strong>B.E. – Artificial Intelligence & Data Science</strong><br>Sambhram Institute of Technology</p>
+          </article>
+          <article class="card">
+            <h3>My Goal</h3>
+            <p>To strengthen my technical skills, gain practical experience and contribute to projects that solve real-world problems.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-sub">Technologies and programming languages I’m learning and practising.</p>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">Python</span>
+          <span class="skill">Java</span>
+          <span class="skill">C Programming</span>
+          <span class="skill">C++</span>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-sub">Add your completed projects here as you build them.</p>
+        <div class="project-grid">
+          <article class="card project-card">
+            <h3>Portfolio Website</h3>
+            <p>A personal website created using HTML and CSS to introduce myself, highlight my skills and showcase my work.</p>
+            <span class="tag">HTML · CSS</span>
+          </article>
+          <article class="card project-card">
+            <h3>Python Mini Project</h3>
+            <p>A space to describe a Python project. Replace this text with your project idea, features and what you learned.</p>
+            <span class="tag">Python</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <h2 class="section-title">Let's Connect</h2>
+          <p>I'm interested in learning, collaborating and exploring opportunities to grow as a developer.</p>
+          <!-- Replace the placeholder links below with your real contact details. -->
+          <div class="actions" style="justify-content:center">
+            <a class="btn primary" href="mailto:your-email@example.com">Email Me</a>
+            <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <p style="font-size:.82rem;margin-top:16px">Update the email and LinkedIn links with your own details before publishing.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Usha Keerthi · Built with HTML & CSS</div>
+  </footer>
+</body>
+</html>
